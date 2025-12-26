@@ -1,0 +1,27 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Env
+.env
+
+# Build
+dist/
+build/
+
+# TypeScript
+*.tsbuildinfo
+
+# Prisma
+prisma/.env
+
+# Logs
+logs
+*.log
+logs/*.log
+
+# OS
+.DS_Store
+Thumbs.db
